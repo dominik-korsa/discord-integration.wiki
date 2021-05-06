@@ -80,9 +80,9 @@ chat:
   webhooks:
     - https://discord.com/api/webhooks/839784039262191627/IYYJo-lXjiyNopEYUwuBAFThIsiSfaKeUTLCgsechCy-31bpkItTeNSSab7iEsA7xDD
 (...)
+```
 8. Repeat for every channel you want to add
 9. If your server is set to offline mode (cracked), set `chat.avatar.offline-mode` to `true`
-```
 
 ***
 Finally you can type `/di reload`. You should see this message: **Discord Integration connected**
