@@ -1,0 +1,89 @@
+This page will help you create a Discord bot and configure Discord Integration to use it.
+
+Please enable the server with this plugin at least once before following the rest of this tutorial, so the config.yml and messages.yml are created. You can also configure the plugin when it's enabled and the server is on, just remember to run `/di reload`.
+
+**Note:** Do not use tabs in **config.yml** or **messages.yml** and use spaces instead. Otherwise the config won't load
+
+# Creating the bot
+1. Go to https://discord.com/developers/applications
+2. Click **New application**, choose a fitting name and click **Create**
+
+![Create an application dialog](https://i.imgur.com/ym5dw2f.png)
+
+3. Open the **Bot** tab. Click **Add Bot**. Confirm, when asked if you want to add a bot
+
+![Add a bot to this app? dialog](https://i.imgur.com/Q1YNxNw.png)
+
+4. Set the icon and name of the bot. Members of your server will be able to see them
+
+![Build-A-Bot](https://i.imgur.com/7xoT8vZ.png)
+
+5. Copy the bot token from this page and paste it in the config.yml file as the `discord-token` field, like so:
+```yaml
+discord-token: LoremIpsum.dolor.sitAmet
+(...)
+```
+## Inviting the bot to your server
+1. Open the **OAuth2** tab and scroll to **OAuth2 URL Generator**
+2. Pick **bot** in scopes
+
+![Scopes selection](https://i.imgur.com/Vw5txEW.png)
+
+3. In the **Bot Permissions** box, select **Administrator**. You can also manually select all the scopes the bot should have, but this might prevent the bot from working
+
+![Bot Permissions box](https://i.imgur.com/XgBFIho.png)
+
+4. Copy the authorization URL
+
+![Authorization URL](https://i.imgur.com/7UQygVY.png)
+
+5. Open the URL in your browser. Pick a server to add the bot to and click **Continue**
+
+![Connect with Discord](https://i.imgur.com/J7kZnmT.png)\
+(pretend this is in English)
+
+6. Confirm the scopes and click **Authorize**
+
+## Configuring synced channels
+1. Right click on the channel you want to sync
+2. Click **Copy ID** (you need to enable **Developer Mode** in **Advanced** Discord settings, to see this option)
+3. Paste the ID in the ``chat.channels`` list
+```yml
+(...)
+chat:
+  channels:
+    - 814059044134322189
+(...)
+4. Repeat for every channel you want to sync
+```
+
+## Configuring Webhooks
+You need to create webhooks in order for the Minecraft chat messages to be shown on Discord
+1. Open **Server Settings** and click on the **Integrations** tab
+2. Click **View Webhooks**
+
+![View Webhooks](https://i.imgur.com/0paN2Wq.png)
+
+3. Click **New Webhook**
+4. Pick the channel you want the webhook to post to
+5. You can pick a name and icon, but they won't actually show up to members
+
+![Capitan Hook](https://i.imgur.com/onTB5fY.png)
+
+6. Click **Copy Webhook URL**
+7. Paste the webook in the `chat.webhooks` list
+```yaml
+(...)
+chat:
+  channels:
+    - 814059044134322189
+  webhooks:
+    - https://discord.com/api/webhooks/839784039262191627/IYYJo-lXjiyNopEYUwuBAFThIsiSfaKeUTLCgsechCy-31bpkItTeNSSab7iEsA7xDD
+(...)
+8. Repeat for every channel you want to add
+9. If your server is set to offline mode (cracked), set `chat.avatar.offline-mode` to `true`
+```
+
+***
+Finally you can type `/di reload`. You should see this message: **Discord Integration connected**
+
