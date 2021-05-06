@@ -54,8 +54,8 @@ chat:
   channels:
     - 814059044134322189
 (...)
-4. Repeat for every channel you want to sync
 ```
+4. Repeat for every channel you want to sync
 
 ## Configuring Webhooks
 You need to create webhooks in order for the Minecraft chat messages to be shown on Discord
