@@ -66,7 +66,7 @@ You need to create webhooks in order for the Minecraft chat messages to be shown
 
 3. Click **New Webhook**
 4. Pick the channel you want the webhook to post to
-5. You can pick a name and icon, but they won't actually show up to members
+5. Pick a name and icon
 
 ![Capitan Hook](https://i.imgur.com/onTB5fY.png)
 
