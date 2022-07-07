@@ -63,13 +63,13 @@ chat:
 
 ## Configuring Webhooks
 You need to create webhooks in order for the Minecraft chat messages to be shown on Discord
-1. Open **Server Settings** and click on the **Integrations** tab
-2. Click **View Webhooks**
+1. Click **Edit channel** on the channel you want to receive Minecraft messages on
+2. Click on the **Integrations** tab and click **View Webhooks**
 
 ![View Webhooks](https://i.imgur.com/0paN2Wq.png)
 
 3. Click **New Webhook**
-4. Pick the channel you want the webhook to post to
+4. Pick the channel
 5. Pick a name and icon
 
 ![Capitan Hook](https://i.imgur.com/onTB5fY.png)
