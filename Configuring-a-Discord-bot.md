@@ -28,7 +28,7 @@ discord-token: LoremIpsum.dolor.sitAmet
 (...)
 ```
 ## Inviting the bot to your server
-1. Open the **OAuth2** tab and scroll to **OAuth2 URL Generator**
+1. Open the **OAuth2**/**URL Genrator** tab
 2. Pick **bot** and **applications.commands** in scopes
 
 ![Scopes selection](https://i.imgur.com/hVgSCKq.png)
