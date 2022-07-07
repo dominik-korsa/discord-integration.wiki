@@ -25,9 +25,9 @@ discord-token: LoremIpsum.dolor.sitAmet
 ```
 ## Inviting the bot to your server
 1. Open the **OAuth2** tab and scroll to **OAuth2 URL Generator**
-2. Pick **bot** in scopes
+2. Pick **bot** and **applications.commands** in scopes
 
-![Scopes selection](https://i.imgur.com/Vw5txEW.png)
+![Scopes selection](https://i.imgur.com/hVgSCKq.png)
 
 3. In the **Bot Permissions** box, select **Administrator**. You can also manually select all the scopes the bot should have, but this might prevent the bot from working
 
