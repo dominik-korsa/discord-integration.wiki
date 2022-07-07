@@ -48,6 +48,13 @@ discord-token: LoremIpsum.dolor.sitAmet
 
 6. Confirm the scopes and click **Authorize**
 
+7. Open **Server Setting**/**Roles**
+
+8. Move the bot role to the top
+
+![Managing roles](https://user-images.githubusercontent.com/29484605/177819031-48e2de7f-16ed-4d07-992d-197322bb5457.png)
+
+
 ## Configuring synced channels
 1. Right click on the channel you want to sync
 2. Click **Copy ID** (you need to enable **Developer Mode** in **Advanced** Discord settings, to see this option)
