@@ -24,8 +24,9 @@ Please enable the server with this plugin at least once before following the res
 
 6. Copy the bot token from this page and paste it in the config.yml file as the `discord-token` field, like so:
 ```yaml
-discord-token: LoremIpsum.dolor.sitAmet
-(...)
+# (...)
+discord-token: YOUR.TOKEN.HERE
+# (...)
 ```
 ## Inviting the bot to your server
 1. Open the **OAuth2**/**URL Genrator** tab
@@ -60,11 +61,11 @@ discord-token: LoremIpsum.dolor.sitAmet
 2. Click **Copy ID** (you need to enable **Developer Mode** in **Advanced** Discord settings, to see this option)
 3. Paste the ID in the ``chat.channels`` list
 ```yml
-(...)
+# (...)
 chat:
   channels:
     - 814059044134322189
-(...)
+# (...)
 ```
 4. Repeat for every channel you want to sync
 
@@ -84,13 +85,13 @@ You need to create webhooks in order for the Minecraft chat messages to be shown
 6. Click **Copy Webhook URL**
 7. Paste the webook in the `chat.webhooks` list
 ```yaml
-(...)
+# (...)
 chat:
   channels:
     - 814059044134322189
   webhooks:
     - https://discord.com/api/webhooks/839784039262191627/IYYJo-lXjiyNopEYUwuBAFThIsiSfaKeUTLCgsechCy-31bpkItTeNSSab7iEsA7xDD
-(...)
+# (...)
 ```
 8. Repeat for every channel you want to add
 9. If your server is set to offline mode (cracked), set `chat.avatar.offline-mode` to `true`
