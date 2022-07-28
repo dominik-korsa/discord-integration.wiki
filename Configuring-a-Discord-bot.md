@@ -25,7 +25,7 @@ Please enable the server with this plugin at least once before following the res
 6. Copy the bot token from this page and paste it in the config.yml file as the `discord-token` field, like so:
 ```yaml
 # (...)
-discord-token: YOUR.TOKEN.HERE
+discord-token: PASTE.YOUR.TOKEN.HERE
 # (...)
 ```
 ## Inviting the bot to your server
@@ -58,13 +58,13 @@ discord-token: YOUR.TOKEN.HERE
 
 ## Configuring synced channels
 1. Right click on the channel you want to sync
-2. Click **Copy ID** (you need to enable **Developer Mode** in **Advanced** Discord settings, to see this option)
-3. Paste the ID in the ``chat.channels`` list
+2. Click **Copy Link** (you can also click **Copy ID**, if you have Developer Mode enabled)
+3. Paste the ID or link in the ``chat.channels`` list
 ```yml
 # (...)
 chat:
   channels:
-    - 814059044134322189
+    - PASTE_YOUR_CHANNEL_ID_OR_LINK_HERE
 # (...)
 ```
 4. Repeat for every channel you want to sync
