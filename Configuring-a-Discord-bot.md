@@ -10,7 +10,7 @@ Please enable the server with this plugin at least once before following the res
 
 ![Create an application dialog](https://i.imgur.com/ym5dw2f.png)
 
-3. Set the icon and name of the bot. Members of your server will be able to see them
+3. Open the **Bot** tab, then set the icon and name of the bot. Members of your server will be able to see them
 
 ![Build-A-Bot](https://i.imgur.com/7xoT8vZ.png)
 
