@@ -10,19 +10,15 @@ Please enable the server with this plugin at least once before following the res
 
 ![Create an application dialog](https://i.imgur.com/ym5dw2f.png)
 
-3. Open the **Bot** tab. Click **Add Bot**. Confirm, when asked if you want to add a bot
-
-![Add a bot to this app? dialog](https://i.imgur.com/Q1YNxNw.png)
-
-4. Set the icon and name of the bot. Members of your server will be able to see them
+3. Set the icon and name of the bot. Members of your server will be able to see them
 
 ![Build-A-Bot](https://i.imgur.com/7xoT8vZ.png)
 
-5. Enable **Server members intent** and **Message content intent** below:
+4. Enable **Server members intent** and **Message content intent** below:
 
 ![Configuring intents](https://user-images.githubusercontent.com/29484605/177774756-812e81c2-6551-46db-a76e-05aca9e875e2.png)
 
-6. Copy the bot token from this page and paste it in the config.yml file as the `discord-token` field, like so:
+5. Copy the bot token from this page and paste it in the config.yml file as the `discord-token` field, like so:
 ```yaml
 # (...)
 discord-token: PASTE.YOUR.TOKEN.HERE
